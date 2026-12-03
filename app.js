@@ -44,15 +44,15 @@ $('#header-github').innerHTML=profileLink();$('#footer-github').innerHTML=profil
 const contacts=[{label:'GitHub',icon:'github',url:externalURL(siteConfig.profile.github,{github:true})},{label:'Email',icon:'mail',url:emailURL(siteConfig.profile.email)},{label:'哔哩哔哩',icon:'image',url:externalURL(siteConfig.profile.bilibili)},{label:'小红书',icon:'book-open',url:externalURL(siteConfig.profile.xiaohongshu)}];
 $('#contact-links').innerHTML=contacts.map(item=>item.url?`<a href="${esc(item.url)}" ${item.url.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>${icon(item.icon)}${esc(item.label)}${icon('arrow-up-right')}</a>`:`<span>${icon(item.icon)}${esc(item.label)} <small>待补充</small></span>`).join('');
 
-function renderFeaturedSkill(id='prompt-architect'){
-  const featuredIds=['prompt-architect','visual-story','idea-to-interface'];
+function renderFeaturedSkill(id='brand-design-fullcase-workflow'){
+  const featuredIds=['brand-design-fullcase-workflow','office-keyboard-mouse-tvc','amazon-keyboard-video-v8'];
   const skill=skills.find(item=>item.id===id);
   if(!skill||!featuredIds.includes(id))return;
   const category=categories.find(item=>item.id===skill.category);
   document.querySelectorAll('[data-featured-skill]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.featuredSkill===id)));
   $('#hero-featured-filename').textContent=`${skill.id} / SKILL.md`;
   const preview=skill.prompt.split('\n').filter(Boolean).slice(0,4);
-  $('#hero-featured-content').innerHTML=`<div class="workbench-skill"><p class="skill-file-label">${esc(category.label)} / 示例技能</p><h2>${esc(skill.subtitle)}</h2><p class="workbench-description">${esc(skill.description)}</p><pre class="workbench-prompt"><code><span class="code-comment"># ${esc(skill.title)}</span>\n\n${preview.map((line,index)=>index===0?esc(line):`<b>${esc(line.split('：')[0])}：</b>${esc(line.split('：').slice(1).join('：'))}`).join('\n')}</code></pre><button class="workbench-action" type="button" data-open="${esc(skill.id)}" aria-label="查看完整技能：${esc(skill.title)}">查看完整技能与提示词 ${icon('arrow-up-right')}</button></div>`;
+  $('#hero-featured-content').innerHTML=`<div class="workbench-skill"><p class="skill-file-label">${esc(category.label)} / 已收录 Skill</p><h2>${esc(skill.subtitle)}</h2><p class="workbench-description">${esc(skill.description)}</p><pre class="workbench-prompt"><code><span class="code-comment"># ${esc(skill.title)}</span>\n\n${preview.map((line,index)=>index===0?esc(line):`<b>${esc(line.split('：')[0])}：</b>${esc(line.split('：').slice(1).join('：'))}`).join('\n')}</code></pre><button class="workbench-action" type="button" data-open="${esc(skill.id)}" aria-label="查看完整技能：${esc(skill.title)}">查看完整技能与提示词 ${icon('arrow-up-right')}</button></div>`;
 }
 
 function projectStage(project){

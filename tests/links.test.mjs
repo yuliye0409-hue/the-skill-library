@@ -30,13 +30,13 @@ test('published projects have real addresses and exclude the site itself and pla
     assert.notEqual(project.status,'示例展示位');
   }
 });
-test('verified owner and website metadata are bound, while sample Skills remain unbound',()=>{
+test('verified owner and website metadata are bound, with zero unbound sample Skills',()=>{
   assert.equal(siteConfig.profile.github,'https://github.com/yuliye0409-hue');
   for(const key of ['email','bilibili','xiaohongshu'])assert.equal(siteConfig.profile[key],null);
   assert.equal(externalURL(siteConfig.repository,{repository:true}),siteConfig.repository);
   assert.equal(externalURL(siteConfig.url),siteConfig.url);
-  skills.filter(skill=>!skill.source).forEach(skill=>assert.equal(siteConfig.skills[skill.id],null));
-  skills.filter(skill=>skill.source).forEach(skill=>assert.equal(siteConfig.skills[skill.id],siteConfig.repository));
+  assert.deepEqual(Object.keys(siteConfig.skills).sort(),skills.map(skill=>skill.id).sort());
+  skills.forEach(skill=>assert.equal(siteConfig.skills[skill.id],siteConfig.repository));
   assert.equal(Object.hasOwn(siteConfig.skills,'amazon-a-plus-video-script'),false);
   const download=new URL(skills.find(skill=>skill.source).download,siteConfig.url);
   assert.equal(download.href,'https://yuliye0409-hue.github.io/yuli-studio-skills/public/skills/office-keyboard-mouse-tvc.zip');
