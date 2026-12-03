@@ -1,0 +1,100 @@
+// These local storyboards illustrate each tool with sample inputs and outputs.
+const keyboard = '<div class="demo-keyboard" aria-label="键盘与鼠标"><i></i><b></b></div>';
+const landscape = '<div class="demo-landscape" aria-label="夕阳与山脊"></div>';
+const mark = '<div class="demo-mark">◐</div>';
+const demos = {
+  'office-keyboard-mouse-tvc': {
+    title:'把 15 秒分给三个镜头', color:'#bf5833', stages:['开场','操作','收尾'],
+    frames:[
+      ['00–03 s · 俯拍全景', keyboard, '从空桌面开始，让键盘和鼠标进入画面。'],
+      ['03–11 s · 触键特写', '<div class="demo-keycap">Enter ↵</div>', '切到单颗按键，拍下一次完整的按压和回弹。'],
+      ['11–15 s · 产品定格','<div class="demo-cutlist"><span>桌面<br>3 s</span><span>触键<br>8 s</span><span>定格<br>4 s</span></div>','将三个镜头拼成 15 秒，结尾回到完整产品。']
+    ]
+  },
+  'copywriting-master': {
+    title:'为同一卖点换一句表达', color:'#b24d28', stages:['原文','语境','改写'],
+    frames:[
+      ['原图上的卖点','<strong>紧凑键盘<br>节省桌面空间</strong>','提取产品信息，保留“紧凑”这个事实。'],
+      ['目标市场 · US','<strong>Compact layout.</strong><small>居家办公 / 小桌面</small>','把规格翻译成使用者关心的桌面空间。'],
+      ['英文海报标题','<strong>Small keyboard.<br>More desk.</strong>','用两行短句排成主标题，给产品图留出位置。']
+    ]
+  },
+  'amazon-keyboard-video-v8': {
+    title:'拆解一次触键的分镜',color:'#4c6198',stages:['构图','动作','衔接'],
+    frames:[
+      ['镜头 02 · 近景',keyboard,'固定机位，将空格键放在画面中央。'],
+      ['02A · 按下','<div class="demo-keycap">Space</div>','食指垂直落下，按键到达最低点。'],
+      ['02B · 回弹','<strong>Release → Cut</strong><small>指尖离开，再切回桌面全景</small>','在回弹结束时切镜，让动作完整落在同一镜头。']
+    ]
+  },
+  'brand-design-fullcase-workflow': {
+    title:'从一个符号到一套识别',color:'#306447',stages:['概念','识别','应用'],
+    frames:[
+      ['咖啡店 · 品牌概念','<strong>半日咖啡</strong><small>午后光影 / 街角小店</small>','用半明半暗的圆，提取“半日”的视觉线索。'],
+      ['标志与主色',mark+'<div class="demo-swatches"><i></i><i></i><i></i></div>','固定符号比例，并确定墨绿、奶油白和暖橙。'],
+      ['包装试排','<div class="demo-pack">◐<br>半日咖啡<small>HALF DAY COFFEE</small></div>','将同一个符号和字标排进咖啡豆袋。']
+    ]
+  },
+  'ai-question-notebook': {
+    title:'把一次提问记成术语卡',color:'#73589d',stages:['提问','释义','归档'],
+    frames:[
+      ['搜索术语','<strong>什么是 token？</strong>','从真实阅读中遇到的陌生词开始。'],
+      ['阅读解释','<strong>Token</strong><small>模型处理文本时使用的基本单位</small>','一个 token 可以对应一个词、词的一部分或标点。'],
+      ['形成笔记','<strong>Token ≠ 单词</strong><small>AI 术语笔记 / 文本处理</small>','留下容易混淆的区别，方便下次检索。']
+    ]
+  },
+  'prompt-tool': {
+    title:'把参考图写成双语提示词',color:'#285bc1',stages:['选图','描述','复制'],
+    frames:[
+      ['悬停网页图片',landscape,'选中一张夕阳山景图，打开图片工具。'],
+      ['生成描述',landscape+'<small>山脊 · 低角度暖光</small>','点击生成，查看图片中的主体和光线。'],
+      ['双语结果','<strong>夕照山脊</strong><small>A mountain ridge in warm sunset light.</small>','分别复制中文或英文提示词，用于下一次创作。']
+    ]
+  }
+};
+
+export function showBookDemo(host,id) {
+  const demo=demos[id];
+  host.replaceChildren();
+  if (!demo) return () => {};
+  host.style.setProperty('--demo-ink',demo.color);
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const view=document.createElement('div');
+  view.className='demo-leaf';
+  view.innerHTML='<small>操作演示 · 样例</small><h3></h3><div class="demo-scene"><small></small><div class="demo-art"></div></div><p class="demo-note"></p><div class="demo-controls" role="group" aria-label="演示播放控制"></div>';
+  view.querySelector('h3').textContent=demo.title;
+  host.append(view);
+  const controls=view.querySelector('.demo-controls');
+  let frame=0,timer;
+  const toggle=document.createElement('button');
+  function playback(on) {
+    clearInterval(timer);
+    timer=on ? setInterval(()=>{if(!document.hidden) draw((frame+1)%demo.frames.length);},4000) : null;
+    toggle.textContent=on?'Ⅱ':'▶';
+    toggle.setAttribute('aria-label',on?'暂停演示':'播放演示');
+  }
+  const buttons=demo.stages.map((label,index)=>{
+    const btn=document.createElement('button');
+    btn.textContent=label;
+    btn.onclick=()=>{playback(false);draw(index);};
+    controls.append(btn);
+    return btn;
+  });
+  toggle.onclick=()=>playback(!timer);
+  controls.append(toggle);
+  function draw(index) {
+    frame=index;
+    const [label,art,note]=demo.frames[index];
+    const scene=view.querySelector('.demo-scene');
+    scene.querySelector('small').textContent=label;
+    scene.querySelector('.demo-art').innerHTML=art;
+    view.querySelector('.demo-note').textContent=note;
+    buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===index));
+    if (!reduced.matches) scene.animate([{opacity:.35,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:420});
+  }
+  const motionChange=()=>{if(reduced.matches) playback(false);};
+  reduced.addEventListener('change',motionChange);
+  draw(0);
+  playback(!reduced.matches);
+  return ()=>{clearInterval(timer);reduced.removeEventListener('change',motionChange);};
+}

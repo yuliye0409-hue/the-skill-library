@@ -21,12 +21,12 @@ async function choose(panel){await page.locator(`#tab-${panel}`).click();}
 try{
   await page.goto(baseURL,{waitUntil:'networkidle'});
   await page.evaluate(()=>document.fonts.ready);
-  check('Document title uses Yuli Studio',(await page.title()).startsWith('Yuli Studio'));
-  check('Header and footer use new brand',await page.locator('.brand').evaluateAll(elements=>elements.length===2&&elements.every(element=>element.textContent.includes('Yuli Studio'))));
-  check('Shared Y monogram in header and footer',await page.locator('.brand svg use').evaluateAll(elements=>elements.length===2&&elements.every(element=>element.getAttribute('href')==='./public/logo.svg#yuli-mark')));
+  check('Document title uses 技能书房',(await page.title()).startsWith('技能书房'));
+  check('Header and footer use new brand',await page.locator('.brand').evaluateAll(elements=>elements.length===2&&elements.every(element=>element.textContent.includes('技能书房'))));
+  check('Shared Book mark in header and footer',await page.locator('.brand svg use').evaluateAll(elements=>elements.length===2&&elements.every(element=>element.getAttribute('href')==='./public/logo.svg#library-mark')));
   check('Self-referential and unbound project cards are removed',await page.locator('[data-project-card="skill-garden"], [data-project-card="creative-workbench"], [data-project-card="automation-kit"]').count()===0&&await page.locator('#project-count').textContent()==='02');
   check('No old public-facing brand',await page.locator('body').textContent().then(text=>!text.includes('技能自留地')&&!text.includes('THE CREATIVE GARDEN')&&!text.includes('SKILL GARDEN')));
-  check('Favicon switched to refreshed Y mark',await page.locator('link[rel=icon]').getAttribute('href')==='./public/favicon.svg?v=yuli-1');
+  check('Favicon switched to library mark',await page.locator('link[rel=icon]').getAttribute('href')==='./public/favicon.svg?v=library-1');
   check('Five primary content tabs',await page.locator('.main-tab').count()===5);
   check('Products include both requested tools',await page.locator('#panel-products').isVisible()&&await page.locator('.project-card').count()===2&&await page.locator('[data-project-card="ai-question-notebook"] .project-name').textContent()==='问而知 · AI 使用笔记'&&await page.locator('[data-project-card="prompt-tool"] .project-name').textContent()==='Prompt-Tool · 图像提示词');
   check('Notebook project links to its real repository and live demo',await page.locator('#project-grid [data-repository="ai-question-notebook"]').getAttribute('href')===siteConfig.projects['ai-question-notebook'].repository&&await page.locator('#project-grid [data-demo-link="ai-question-notebook"]').getAttribute('href')===siteConfig.projects['ai-question-notebook'].demo);
@@ -135,7 +135,7 @@ try{
       await page.locator('.question-notebook-card').screenshot({path:screenshotPath('question-notebook-mobile.png')});
       await page.locator('#menu-toggle').click();
       check('Mobile navigation opens native modal',await page.locator('#mobile-menu').evaluate(menu=>menu.open));
-      check('Mobile menu uses new name',await page.locator('.mobile-menu-top>span').textContent()==='Yuli Studio');
+      check('Mobile menu uses new name',await page.locator('.mobile-menu-top>span').textContent()==='技能书房');
       await page.locator('#mobile-menu [data-panel="articles"]').click();
       check('Mobile navigation selects and closes',await page.locator('#panel-articles').isVisible()&&!await page.locator('#mobile-menu').evaluate(menu=>menu.open));
     }

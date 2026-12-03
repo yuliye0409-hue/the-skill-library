@@ -4,8 +4,8 @@
  * 仓库仅支持 https://github.com/用户名/仓库名；演示网址支持 HTTPS。
  */
 export const siteConfig = {
-  name: 'Yuli Studio',
-  englishName: 'DESIGN · BUILD · SHARE',
+  name: '技能书房',
+  englishName: 'The Skill Library',
   version: '4.0',
   repository: 'https://github.com/yuliye0409-hue/yuli-studio-skills',
   url: 'https://yuliye0409-hue.github.io/yuli-studio-skills/',

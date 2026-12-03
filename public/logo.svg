@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><title>Yuli Studio</title><g id="yuli-mark"><rect x="1" y="1" width="30" height="30" rx="8" fill="#171717"/><path d="m9.5 9.5 6.5 7 6.5-7M16 16.5v7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>技能书房 · The Skill Library</title>
+  <g id="library-mark">
+    <rect width="32" height="32" rx="7" fill="#191a19"/>
+    <path fill="#faf9f5" d="M4 7.5c4.5-.6 8.3.3 11.2 2.7v15.2C12.1 23.1 8.5 22.3 4 22.9zm24 0c-4.5-.6-8.3.3-11.2 2.7v15.2c3.1-2.3 6.7-3.1 11.2-2.5z"/>
+    <path fill="#ed592e" d="M21 7.7l3.7-.65v9l-1.9-1.35-1.8 2.05z"/>
+  </g>
+</svg>

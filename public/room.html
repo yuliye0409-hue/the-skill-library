@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../"><title>技能书房 · The Skill Library</title><link rel="icon" href="./public/favicon.svg?v=library-1"><link rel="stylesheet" href="./public/room.css"></head>
+<body><header><span class="inventory" id="count"></span><a class="wordmark" href="./"><img src="./public/logo.svg" alt="" width="34" height="34"><span>技能书房<small>The Skill Library</small></span></a></header>
+<main id="stage"><div id="volumes"></div><section class="intro">
+<div class="finder"><input type="search" id="find" aria-label="搜索技能与插件" placeholder="搜索技能与插件"><kbd>/</kbd><div id="results" hidden></div></div>
+<h1>The Skill<br><button id="shuffle" aria-label="重排书封"></button> Library.</h1>
+<p>一本一个方法，一册一个工具。</p><button id="browse" class="black">浏览馆藏　↗</button><div id="chips"></div>
+</section></main>
+<footer>
+  <small>拖动书封 · 滚轮旋转 · 点击翻阅</small>
+  <div class="switch"><button id="orbit" aria-pressed="true">◌ 环绕</button><button id="grid" aria-pressed="false">▦ 网格</button></div>
+</footer>
+<dialog id="reader" aria-labelledby="title"><button class="close" aria-label="关闭">×</button><div class="spread"><div id="reading-art" role="region" aria-label="操作演示"></div><article><small id="kind"></small><h2 id="title"></h2><p id="desc"></p><div id="links"></div></article></div><nav><button id="prev" aria-label="上一本">←</button><button id="next" aria-label="下一本">→</button></nav></dialog>
+<script type="module" src="./public/room.js"></script></body></html>

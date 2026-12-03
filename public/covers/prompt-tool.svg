@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="478" viewBox="0 0 360 478" role="img">
+  <title>Prompt-Tool · 图像提示词</title>
+  <rect width="360" height="478" fill="#1d4fd6"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#fff5df">
+    <text x="27" y="35" font-weight="700" font-size="12" letter-spacing="1.6">IMAGE TO PROMPT</text>
+    <path d="M27 49h306" fill="none" stroke="#fff5df" opacity=".55"/>
+    <g font-size="51" font-weight="900" letter-spacing="-2.2">
+      <text x="25" y="115">Prompt-Tool</text>
+      <text x="25" y="177">图像提示词</text>
+    </g>
+    <rect x="35" y="216" width="246" height="153" rx="4" fill="#e2eaff"/><path d="M35 245h246" stroke="#1942ae" stroke-width="3"/><g fill="#264bae"><circle cx="49" cy="231" r="3"/><circle cx="60" cy="231" r="3"/><circle cx="71" cy="231" r="3"/></g><circle cx="93" cy="276" r="16" fill="#f9a457"/><path d="M45 352l71-58 43 30 45-55 65 83z" fill="#486ac7"/><rect x="150" y="312" width="170" height="82" fill="#102353"/><path d="M167 336l10 8-10 8m17 0h18m-37 23h104" fill="none" stroke="#dce9ff" stroke-width="4"/><path d="M114 276l5 49 12-12 10 19 8-5-10-18 16-2z" fill="#ffe37b" stroke="#142048" stroke-width="3"/>
+    <path d="M27 427h306" fill="none" stroke="#fff5df" opacity=".55"/>
+    <text x="27" y="452" font-size="14" font-weight="600">浏览器扩展 · 中英提示词</text>
+    <text x="333" y="452" text-anchor="end" font-size="11" font-weight="700">The Skill Library</text>
+  </g>
+</svg>

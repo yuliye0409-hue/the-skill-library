@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="478" viewBox="0 0 360 478" role="img">
+  <title>分镜脚本 · 编写</title>
+  <rect width="360" height="478" fill="#efe6d4"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#172039">
+    <text x="27" y="35" font-weight="700" font-size="12" letter-spacing="1.6">SHOT SEQUENCE</text>
+    <path d="M27 49h306" fill="none" stroke="#172039" opacity=".55"/>
+    <g font-size="57" font-weight="900" letter-spacing="-2.2">
+      <text x="25" y="115">分镜脚本</text>
+      <text x="25" y="177">编写</text>
+    </g>
+    <g transform="rotate(-10 180 310)"><rect x="-30" y="236" width="420" height="152" fill="#172039"/><path d="M-12 244h12v7h-12z M-12 373h12v7h-12z" fill="#efe6d4"/><path d="M11 244h12v7h-12z M11 373h12v7h-12z" fill="#efe6d4"/><path d="M34 244h12v7h-12z M34 373h12v7h-12z" fill="#efe6d4"/><path d="M57 244h12v7h-12z M57 373h12v7h-12z" fill="#efe6d4"/><path d="M80 244h12v7h-12z M80 373h12v7h-12z" fill="#efe6d4"/><path d="M103 244h12v7h-12z M103 373h12v7h-12z" fill="#efe6d4"/><path d="M126 244h12v7h-12z M126 373h12v7h-12z" fill="#efe6d4"/><path d="M149 244h12v7h-12z M149 373h12v7h-12z" fill="#efe6d4"/><path d="M172 244h12v7h-12z M172 373h12v7h-12z" fill="#efe6d4"/><path d="M195 244h12v7h-12z M195 373h12v7h-12z" fill="#efe6d4"/><path d="M218 244h12v7h-12z M218 373h12v7h-12z" fill="#efe6d4"/><path d="M241 244h12v7h-12z M241 373h12v7h-12z" fill="#efe6d4"/><path d="M264 244h12v7h-12z M264 373h12v7h-12z" fill="#efe6d4"/><path d="M287 244h12v7h-12z M287 373h12v7h-12z" fill="#efe6d4"/><path d="M310 244h12v7h-12z M310 373h12v7h-12z" fill="#efe6d4"/><path d="M333 244h12v7h-12z M333 373h12v7h-12z" fill="#efe6d4"/><path d="M356 244h12v7h-12z M356 373h12v7h-12z" fill="#efe6d4"/><path d="M379 244h12v7h-12z M379 373h12v7h-12z" fill="#efe6d4"/><svg x="4" y="259" width="110" height="105" viewBox="0 0 110 105"><rect width="110" height="105" fill="#ff8448"/><g transform="translate(0 0) scale(1)"><path d="M3 90l23-42 81 9-17 42z" fill="#1b2c4b"/><path d="M27 56l65 8m-68 1 65 8m-70 1 63 7" stroke="#efe6d4" stroke-width="5" stroke-dasharray="8 3"/></g></svg><svg x="124" y="259" width="110" height="105" viewBox="0 0 110 105"><rect width="110" height="105" fill="#7a98dc"/><g transform="translate(-14 -8) scale(1.25)"><path d="M3 90l23-42 81 9-17 42z" fill="#1b2c4b"/><path d="M27 56l65 8m-68 1 65 8m-70 1 63 7" stroke="#efe6d4" stroke-width="5" stroke-dasharray="8 3"/></g></svg><svg x="244" y="259" width="110" height="105" viewBox="0 0 110 105"><rect width="110" height="105" fill="#ecb340"/><g transform="translate(-28 -16) scale(1.5)"><path d="M3 90l23-42 81 9-17 42z" fill="#1b2c4b"/><path d="M27 56l65 8m-68 1 65 8m-70 1 63 7" stroke="#efe6d4" stroke-width="5" stroke-dasharray="8 3"/></g></svg></g>
+    <path d="M27 427h306" fill="none" stroke="#172039" opacity=".55"/>
+    <text x="27" y="452" font-size="14" font-weight="600">逐镜脚本 · 镜头衔接</text>
+    <text x="333" y="452" text-anchor="end" font-size="11" font-weight="700">The Skill Library</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="478" viewBox="0 0 360 478" role="img">
+  <title>文案策划 · 大师</title>
+  <rect width="360" height="478" fill="#f26b1d"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#251a13">
+    <text x="27" y="35" font-weight="700" font-size="12" letter-spacing="1.6">LOCALIZED COPY</text>
+    <path d="M27 49h306" fill="none" stroke="#251a13" opacity=".55"/>
+    <g font-size="57" font-weight="900" letter-spacing="-2.2">
+      <text x="25" y="115">文案策划</text>
+      <text x="25" y="177">大师</text>
+    </g>
+    <path fill="#ffe9b5" d="M24 221h196v102h-91l-35 32v-32H24z"/><text x="44" y="299" font-size="71" font-weight="900" fill="#2b1b15">文</text><path fill="#292019" d="M149 285h184v103h-27v26l-31-26H149z"/><text x="166" y="364" font-size="77" font-weight="800" fill="#ffe9b5" letter-spacing="-6">Aa</text>
+    <path d="M27 427h306" fill="none" stroke="#251a13" opacity=".55"/>
+    <text x="27" y="452" font-size="14" font-weight="600">本地化 · 卖点改写</text>
+    <text x="333" y="452" text-anchor="end" font-size="11" font-weight="700">The Skill Library</text>
+  </g>
+</svg>

@@ -32,7 +32,8 @@ function readStorage(key,fallback){try{return JSON.parse(localStorage.getItem(ke
 const stored=readStorage('skill-garden:saved',[]);
 const state={panel:'products',category:'all',query:'',saved:[...new Set(Array.isArray(stored)?stored.filter(id=>skills.some(skill=>skill.id===id)):[])],detail:null};
 document.querySelectorAll('[data-icon]').forEach(element=>{element.outerHTML=icon(element.dataset.icon);});
-document.title=`${siteConfig.name} — Think. Make. Share.`;
+document.title=`${siteConfig.name} · ${siteConfig.englishName}`;
+document.querySelectorAll('.brand').forEach(link=>{link.href='./public/room.html';});
 $('.footer-bottom>span:first-child').textContent=`© 2026 ${siteConfig.name} · V${siteConfig.version}`;
 document.querySelectorAll('.brand>span:last-child').forEach(element=>{element.innerHTML=`${esc(siteConfig.name)}<small>${esc(siteConfig.englishName)}</small>`;});
 document.querySelectorAll('.brand').forEach(element=>element.setAttribute('aria-label',`${siteConfig.name} 首页`));
