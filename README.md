@@ -12,6 +12,8 @@
 
 已收录「分镜脚本编写」Skill（v8）：为亚马逊美区键鼠编写真人场景与纯视觉卖点分镜，输出垂直字段列表、英文提示词和镜头衔接方案。详情入口：`?skill=amazon-keyboard-video-v8#skills`。原始 ZIP 与其中的 `SKILL.md` 均原样发布；解压后将文件放入 `amazon-keyboard-video-v8/` 独立目录，内部调用名为 `$amazon-keyboard-video-v8`。生成结果仍需实际验收。
 
+现已新增收录「全品类品牌设计全案」Skill（`brand-design-fullcase-workflow`）：支持从两三句想法出发，覆盖 3C 硬件、餐饮门店与茶饮美妆、时尚生活方式、户外机能与运动、数字 SaaS、原创 IP 潮玩及空间快闪展陈 7 大行业轨道，端到端输出品牌策略、Logo/定制字标、1:1 包装刀模、7 组实物样机、Figma 品牌手册与 9 章节作品集以及交互式作品集网页。详情入口：`?skill=brand-design-fullcase-workflow#skills`，完整 ZIP 包含 `SKILL.md`、4 份 `references/` 规范手册与 `scripts/serve-local.ps1`。
+
 - 网站：https://yuliye0409-hue.github.io/yuli-studio-skills/
 - 源码：https://github.com/yuliye0409-hue/yuli-studio-skills
 - 浏览器编辑器：https://github.dev/yuliye0409-hue/yuli-studio-skills
@@ -51,7 +53,7 @@ node server.mjs
 | 入口 | 内容 |
 |---|---|
 | 产品 | 「问而知」与 Prompt-Tool 两个有实际地址的项目；静态封面、详情与真实入口 |
-| Skills | 一个已收录 Skill 与八个示例技能；分类、搜索、浏览器收藏、提示词复制与三个关联工作流 |
+| Skills | 四个已收录 Skill 与八个示例技能；分类、搜索、浏览器收藏、提示词复制与三个关联工作流 |
 | 文章 | 三篇明确标记的示例草稿，提供完整阅读视图，不编造发布日期 |
 | 关于我 | 无人物的创作理念卡，可替换的个人介绍；不编造经历 |
 | 交流 | 联系方式的待补充状态、交流方向、可复制提纲；不会假装发送成功 |

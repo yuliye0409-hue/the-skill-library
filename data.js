@@ -44,6 +44,18 @@ export const skills = [
     note: '下载包原样保留用户提供的 v8 ZIP，仅含 SKILL.md。站点显示名称为「分镜脚本编写」，内部调用名为 amazon-keyboard-video-v8。解压后请放入同名独立技能目录。防穿帮与无缝衔接是创作约束，生成效果仍需实际验收；本站不执行模型调用或视频生成。',
   },
   {
+    id: 'brand-design-fullcase-workflow', category: 'design', title: '全品类品牌设计全案', subtitle: 'Full-Category Brand Design System',
+    description: '给两三句创意思路，自动覆盖 7 大行业品类，落地策略简报、VI 规范、刀模样机与交互作品集初稿。',
+    tags: ['品牌 VI 全案', '全品类适配'], color: 'stone', art: 'visual', icon: 'pen-tool', languageTag: '7 大行业轨道',
+    source: './public/skills/brand-design-fullcase-workflow/SKILL.md',
+    download: './public/skills/brand-design-fullcase-workflow.zip',
+    overview: '一套从 0 到 1 的全品类品牌设计系统与作品集生产工作流。支持 3C 科技硬件、餐饮门店与茶饮美妆、时尚生活方式、户外机能与运动、数字 SaaS、原创 IP 潮玩及空间快闪展陈 7 大行业轨道（支持跨界组合），串联想法转简报、Logo 与同源定制字标、双轨色板与免费商用字体、1:1 包装刀模、7 组实物样机、Figma 12 块品牌手册与 9 章节作品集、双模式交互网页及浏览器 QA 门禁。',
+    steps: ['下载完整技能 ZIP，解压后保留 brand-design-fullcase-workflow/ 下 SKILL.md、references 与 scripts 的目录结构，按所用 AI 工具的 Skill 机制导入整个目录。', '提供 2–3 句品牌想法或思路，说明目标行业品类、视觉气质关键词与交付范围，选择「全自动直出初稿」或「两处关键卡点确认」模式。', '按 7 阶段流程依次生成品牌企划简报、Logo/字标与超级符号、品类专属包装刀模与 7 组实物样机提示词，并在 Figma 落地品牌手册与 9 章节长图。', '导出本地素材并生成独立交互作品集网页（或原生接入个人官网），先运行本地预览脚本完成桌面端与移动端 QA 验收，再确认部署上线。'],
+    prompt: '请使用 $brand-design-fullcase-workflow，根据我的想法落地一套完整的品牌设计全案初稿。\n\n品牌核心想法 / 主题：[用 2–3 句话描述想做什么品牌、面向谁、核心情绪或记忆点]\n所属行业品类：[3C 硬件 / 餐饮茶饮美妆 / 时尚生活方式 / 户外运动 / 数字 SaaS / 原创 IP 潮玩 / 空间快闪 / 跨界组合]\n视觉风格关键词：[填写，如 极简瑞士 / 暗黑机能 / 复古暖调 / 高饱和潮玩]\n目标交付范围：[策略简报 / Figma 品牌手册与 1:1 刀模 / 7 组实物样机提示词 / 9 章节作品集 / 交互网页]\n执行模式：[全自动直出初稿 / 两处关键卡点确认]\n\n请先输出 Stage 0 品牌企划简报与品类轨道路由方案；所有字体须采用 100% 免费商用字体，Logo 与定制字标保持几何同源，网页开发完成后先在本地预览并完成桌面端（1440px）与移动端（390px）视觉与交互 QA，待我确认后再部署上线。',
+    takeaway: '把两三句灵感思路，沉淀为可落地、可展示、可复用的完整品牌视觉系统。',
+    note: '完整 ZIP 包含 SKILL.md、4 份全品类与 QA 参考手册（references/）及零依赖本地预览脚本（scripts/serve-local.ps1）。解压后请保留完整目录结构导入 AI 工具；本站提供介绍与下载，不直接执行模型调用或 Figma 写入。',
+  },
+  {
     id: 'prompt-architect', category: 'ai', title: '把想法，说清楚', subtitle: 'Prompt Architect',
     description: '把模糊的一句话，变成 AI 能听懂、能执行的好提示词。',
     tags: ['提示词工程', '结构化表达'], color: 'sage', art: 'prompt', icon: 'sparkles', featured: true,
