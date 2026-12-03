@@ -2,8 +2,9 @@ import {skills,projects} from '../data.js';
 import {showBookDemo} from './book-demo.js';
 import {siteConfig} from './site.config.js';
 const $ = selector => document.querySelector(selector);
-const colors=['#ecebe6','#f26b1d','#efe6d4','#1f4a3a','#c9b8ee','#1d4fd6'];
-const books=[...skills,...projects].map((item,i)=>({
+const colors=['#ecebe6','#f26b1d','#efe6d4','#1f4a3a','#1d4fd6'];
+const libraryTools=projects.filter(project=>project.id!=='ai-question-notebook');
+const books=[...skills,...libraryTools].map((item,i)=>({
   item,id:item.id,title:item.name||item.title,group:item.source?'Skills':item.type,
   color:colors[i],image:'./public/covers/'+item.id+'.svg',tilt:[-12,9,-8,13,-11,8][i],
   x:innerWidth/2,y:innerHeight/2,vx:0,vy:0,scale:.15,rotation:0,
@@ -86,7 +87,7 @@ document.onkeydown=e=>{
   }
 };
 let mini=0;$('#shuffle').onclick=()=>{phase+=.19;mini=(mini+1)%books.length;$('#shuffle').style.backgroundImage='url('+books[mini].image+')';};
-$('#count').textContent=skills.length+' Skills　/　'+projects.length+' 个工具';
+$('#count').textContent=skills.length+' Skills　/　'+libraryTools.length+' 个工具';
 stage.onwheel=e=>{if(!grid&&!reader.open&&!e.target.closest('.finder')){e.preventDefault();spin+=Math.max(-100,Math.min(100,e.deltaY))*.00012;}};
 stage.onpointerdown=e=>{
   const book=books.find(b=>b.el.contains(e.target));

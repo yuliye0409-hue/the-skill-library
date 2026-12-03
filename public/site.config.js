@@ -7,8 +7,8 @@ export const siteConfig = {
   name: '技能书房',
   englishName: 'The Skill Library',
   version: '4.0',
-  repository: 'https://github.com/yuliye0409-hue/yuli-studio-skills',
-  url: 'https://yuliye0409-hue.github.io/yuli-studio-skills/',
+  repository: 'https://github.com/yuliye0409-hue/the-skill-library',
+  url: 'https://yuliye0409-hue.github.io/the-skill-library/',
   profile: {
     github: 'https://github.com/yuliye0409-hue',
     email: null,
@@ -20,9 +20,9 @@ export const siteConfig = {
     'prompt-tool': { repository: 'https://github.com/yuliye0409-hue/Prompt-Tool', demo: null, download: 'https://github.com/yuliye0409-hue/Prompt-Tool/archive/refs/heads/main.zip' },
   },
   skills: {
-    'office-keyboard-mouse-tvc': 'https://github.com/yuliye0409-hue/yuli-studio-skills',
-    'copywriting-master': 'https://github.com/yuliye0409-hue/yuli-studio-skills',
-    'amazon-keyboard-video-v8': 'https://github.com/yuliye0409-hue/yuli-studio-skills',
-    'brand-design-fullcase-workflow': 'https://github.com/yuliye0409-hue/yuli-studio-skills',
+    'office-keyboard-mouse-tvc': 'https://github.com/yuliye0409-hue/the-skill-library',
+    'copywriting-master': 'https://github.com/yuliye0409-hue/the-skill-library',
+    'amazon-keyboard-video-v8': 'https://github.com/yuliye0409-hue/the-skill-library',
+    'brand-design-fullcase-workflow': 'https://github.com/yuliye0409-hue/the-skill-library',
   },
 };

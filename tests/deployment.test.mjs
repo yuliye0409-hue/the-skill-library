@@ -14,9 +14,9 @@ test('static build contains only public site assets',async()=>{
     const app=await readFile(path.join(destination,'app.js'),'utf8');
     assert.doesNotMatch(html,/(?:href|src)=["']\/(?!\/)/);
     assert.doesNotMatch(app,/href=["']\/public\//);
-    const prefix='https://example.test/yuli-studio-skills/';
+    const prefix='https://example.test/the-skill-library/';
     for(const match of html.matchAll(/(?:src|href)="(\.\/[^"#]+)"/g)){
-      assert.ok(new URL(match[1],prefix).pathname.startsWith('/yuli-studio-skills/'));
+      assert.ok(new URL(match[1],prefix).pathname.startsWith('/the-skill-library/'));
     }
   }finally{await rm(destination,{recursive:true,force:true});}
 });

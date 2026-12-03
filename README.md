@@ -1,4 +1,4 @@
-# Yuli Studio · V4
+# The Skill Library · V4
 
 个人项目、Skills 与创作手记网站。内容保留「产品 / Skills / 文章 / 关于我 / 交流」五个入口，视觉按确认的 `DESIGN (2).md` 实现；完整规范保存在 `docs/design-spec.md`。
 
@@ -14,19 +14,18 @@
 
 现已新增收录「全品类品牌设计全案」Skill（`brand-design-fullcase-workflow`）：支持从两三句想法出发，覆盖 3C 硬件、餐饮门店与茶饮美妆、时尚生活方式、户外机能与运动、数字 SaaS、原创 IP 潮玩及空间快闪展陈 7 大行业轨道，端到端输出品牌策略、Logo/定制字标、1:1 包装刀模、7 组实物样机、Figma 品牌手册与 9 章节作品集以及交互式作品集网页。详情入口：`?skill=brand-design-fullcase-workflow#skills`，完整 ZIP 包含 `SKILL.md`、4 份 `references/` 规范手册与 `scripts/serve-local.ps1`。
 
-- 网站：https://yuliye0409-hue.github.io/yuli-studio-skills/
-- 源码：https://github.com/yuliye0409-hue/yuli-studio-skills
-- 浏览器编辑器：https://github.dev/yuliye0409-hue/yuli-studio-skills
+- 网站：https://yuliye0409-hue.github.io/the-skill-library/
+- 源码：https://github.com/yuliye0409-hue/the-skill-library
+- 浏览器编辑器：https://github.dev/yuliye0409-hue/the-skill-library
 
 在其他设备登录同一个 GitHub 账号，打开浏览器编辑器，修改文件后在「源代码管理」中填写说明并选择 Commit & Push（提交并推送）。提交到 `master` 后，GitHub Actions 会自动测试并发布到 Pages；可在仓库 Actions 页查看进度。尚未提交的编辑只保存在当前浏览器，不会自动同步到其他设备。
 
 常用修改位置：内容在 `data.js`，外部链接在 `public/site.config.js`，站名与品牌资源也集中维护。浏览器编辑器不运行本地服务器，可在部署完成后刷新在线网站验证。技能收藏仍属于各浏览器的本地数据，不会随 GitHub 源码同步。
 
-这是独立的技能库仓库，不覆盖账号内已有的 `yuli-studio` 网站。
 
 ## 品牌
 
-站名为 Yuli Studio，采用独立绘制的几何 Y 字标。页头、页脚和交流面板共用 `public/logo.svg`；浏览器标签图标为同款 `public/favicon.svg`。保留内部项目 ID 和本地收藏键，避免影响现有绑定与收藏。
+站名为 The Skill Library，采用独立绘制的翻书与书签图标。页头、页脚和交流面板共用 `public/logo.svg`；浏览器标签图标为同款 `public/favicon.svg`。保留内部项目 ID 和本地收藏键，避免影响现有绑定与收藏。
 
 ## 这次的设计
 
@@ -34,7 +33,7 @@
 - 居中首屏，蓝青 / 紫粉 / 红金组成的大面积 CSS mesh 渐变只作为首屏氛围，不用于小图标。
 - Geist / Geist Mono 字体，展示标题字重最高 600；按钮为黑色与白色的胶囊形，导航按钮采用紧凑圆角。
 - 白色卡片、细灰边框和多层轻阴影；黑色工作台与邀请区域，白色四列页脚。
-- 保持无人物形象，不加载原 IP 图片；品牌图标是独立的几何 Y 字标，不复制 Vercel 品牌标志。
+- 保持无人物形象，不加载原 IP 图片；品牌图标是独立的翻书与书签图标，不复制 Vercel 品牌标志。
 - 首屏工作台可切换三个真实的示例技能，并打开详情与可复制提示词。
 - 桌面三列、平板两列、手机单列；断点为 960px / 600px。小于 600px 的导航变成全屏菜单，内容页签允许横向滚动。
 
@@ -67,7 +66,7 @@ Prompt-Tool 需在 Chrome / Edge 扩展管理页加载解压目录，并配置�
 
 ## 办公键鼠完整 TVC 策划 Skill
 
-[直达技能详情](https://yuliye0409-hue.github.io/yuli-studio-skills/?skill=office-keyboard-mouse-tvc#skills)。原始技能目录保存在 `public/skills/office-keyboard-mouse-tvc/`，包括 `SKILL.md`、`agents/openai.yaml` 及 `references/` 下的三个配套文档；与用户提供的本地技能逐文件保持一致。网站上的介绍和调用示例单独维护，不改写 Skill 原文。
+[直达技能详情](https://yuliye0409-hue.github.io/the-skill-library/?skill=office-keyboard-mouse-tvc#skills)。原始技能目录保存在 `public/skills/office-keyboard-mouse-tvc/`，包括 `SKILL.md`、`agents/openai.yaml` 及 `references/` 下的三个配套文档；与用户提供的本地技能逐文件保持一致。网站上的介绍和调用示例单独维护，不改写 Skill 原文。
 
 卡片和详情均提供 `public/skills/office-keyboard-mouse-tvc.zip` 完整下载包，解压后保留 `office-keyboard-mouse-tvc/` 目录结构，按所用 AI 工具的 Skill 机制导入。详情另提供原始 `SKILL.md` 阅读入口。单独复制 `SKILL.md` 会缺少其引用的参考文件，完整安装请使用 ZIP。
 
@@ -86,8 +85,8 @@ profile: {
   bilibili: null,
   xiaohongshu: null,
 },
-repository: 'https://github.com/yuliye0409-hue/yuli-studio-skills', // 当前站点元信息，不作为作品卡片
-url: 'https://yuliye0409-hue.github.io/yuli-studio-skills/',
+repository: 'https://github.com/yuliye0409-hue/the-skill-library', // 当前站点元信息，不作为作品卡片
+url: 'https://yuliye0409-hue.github.io/the-skill-library/',
 projects: {
   'ai-question-notebook': {
     repository: 'https://github.com/yuliye0409-hue/ai-question-notebook',
@@ -141,7 +140,7 @@ node --test tests/*.test.mjs
 可用 `PLAYWRIGHT_MODULE` 指向外部安装的 Playwright，`BROWSER_CHANNEL=msedge` 复用已安装 Edge。
 
 覆盖首屏预览、五个面板、搜索、收藏、复制、文章阅读、工作流、键盘、历史导航、无人物请求，以及 320 / 390 / 600 / 768 / 960 / 1024 / 1440px 布局和导航断点。
-通过网络拦截模拟未来绑定，不修改真实配置、不访问示例仓库。截图输出到 `artifacts/yuli-studio/`，该目录被 Git 忽略。
+通过网络拦截模拟未来绑定，不修改真实配置、不访问示例仓库。截图输出到 `artifacts/the-skill-library/`，该目录被 Git 忽略。
 
 ## 构建与发布
 
@@ -149,4 +148,4 @@ V1 / V2 / V3 的源码分别保留在 `.history/` 下，V3 位于 `.history/v3-2
 
 运行 `node scripts/build-site.mjs`，生成 `_site/` 静态目录。构建采用明确白名单，只发布 `index.html`、`styles.css`、`app.js`、`data.js` 与 `public/`；不发布源码备份、文档、测试、开发服务器或截图。
 
-资源使用相对路径，兼容 GitHub Pages 的 `/yuli-studio-skills/` 仓库子目录。工作流使用 GitHub 托管的 Pages 凭据，无需在源码中放置密钥。仓库为公开仓库，任何人可以查看已提交的源代码；不要提交密码、令牌或私人资料。
+资源使用相对路径，兼容 GitHub Pages 的 `/the-skill-library/` 仓库子目录。工作流使用 GitHub 托管的 Pages 凭据，无需在源码中放置密钥。仓库为公开仓库，任何人可以查看已提交的源代码；不要提交密码、令牌或私人资料。

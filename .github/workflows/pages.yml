@@ -1,4 +1,4 @@
-name: Publish Yuli Studio
+name: Publish The Skill Library
 
 on:
   push:

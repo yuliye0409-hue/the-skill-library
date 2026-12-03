@@ -16,5 +16,5 @@ export async function buildSite(destination=path.join(root,'_site')){
 }
 
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  console.log(`Built Yuli Studio: ${await buildSite()}`);
+  console.log(`Built The Skill Library: ${await buildSite()}`);
 }

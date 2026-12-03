@@ -6,7 +6,7 @@ const require=createRequire(import.meta.url);
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const baseURL=(process.env.BASE_URL||'http://127.0.0.1:4317').replace(/\/$/,'');
 const skill=skills.find(item=>item.source);
-const output=new URL('../artifacts/yuli-studio/',import.meta.url);
+const output=new URL('../artifacts/the-skill-library/',import.meta.url);
 await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_CHANNEL?{channel:process.env.BROWSER_CHANNEL}:{})});
 const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce',permissions:['clipboard-read','clipboard-write'],acceptDownloads:true});
@@ -41,7 +41,7 @@ try{
   await page.waitForFunction(()=>document.querySelector('#copy-prompt').textContent.includes('已复制'));
   // The Windows clipboard converts LF to CRLF; compare the full text after normalization.
   check('Copy writes the complete original prompt',(await page.evaluate(()=>navigator.clipboard.readText())).replaceAll('\r\n','\n')===skill.prompt);
-  check('Source link points at the site repository',await page.locator('.detail-repository [data-repository]').getAttribute('href')==='https://github.com/yuliye0409-hue/yuli-studio-skills');
+  check('Source link points at the site repository',await page.locator('.detail-repository [data-repository]').getAttribute('href')==='https://github.com/yuliye0409-hue/the-skill-library');
   check('Complete ZIP and raw SKILL.md are available',await page.getByRole('link',{name:'下载完整技能 ZIP'}).last().getAttribute('href')===skill.download&&await page.getByRole('link',{name:'查看 SKILL.md'}).getAttribute('href')===skill.source);
   check('Install guide keeps the complete directory',await page.locator('.detail-steps').textContent().then(text=>text.includes('references')&&text.includes('整个目录')));
   await page.keyboard.press('Escape');

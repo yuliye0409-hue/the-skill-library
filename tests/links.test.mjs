@@ -39,7 +39,7 @@ test('verified owner and website metadata are bound, with zero unbound sample Sk
   skills.forEach(skill=>assert.equal(siteConfig.skills[skill.id],siteConfig.repository));
   assert.equal(Object.hasOwn(siteConfig.skills,'amazon-a-plus-video-script'),false);
   const download=new URL(skills.find(skill=>skill.source).download,siteConfig.url);
-  assert.equal(download.href,'https://yuliye0409-hue.github.io/yuli-studio-skills/public/skills/office-keyboard-mouse-tvc.zip');
+  assert.equal(download.href,'https://yuliye0409-hue.github.io/the-skill-library/public/skills/office-keyboard-mouse-tvc.zip');
 });
 test('sample articles are explicitly drafts without invented publish dates',()=>{
   assert.equal(articles.length,3);

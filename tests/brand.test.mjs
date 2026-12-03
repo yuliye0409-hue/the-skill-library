@@ -6,8 +6,8 @@ import {projects} from '../data.js';
 
 test('技能书房 metadata is retained without a self-referential project card',()=>{
   assert.equal(siteConfig.name,'技能书房');
-  assert.equal(siteConfig.repository,'https://github.com/yuliye0409-hue/yuli-studio-skills');
-  assert.equal(siteConfig.url,'https://yuliye0409-hue.github.io/yuli-studio-skills/');
+  assert.equal(siteConfig.repository,'https://github.com/yuliye0409-hue/the-skill-library');
+  assert.equal(siteConfig.url,'https://yuliye0409-hue.github.io/the-skill-library/');
   assert.equal(projects.some(project=>project.id==='skill-garden'),false);
   assert.equal(Object.hasOwn(siteConfig.projects,'skill-garden'),false);
 });

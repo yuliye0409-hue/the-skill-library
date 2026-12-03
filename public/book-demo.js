@@ -35,14 +35,6 @@ const demos = {
       ['包装试排','<div class="demo-pack">◐<br>半日咖啡<small>HALF DAY COFFEE</small></div>','将同一个符号和字标排进咖啡豆袋。']
     ]
   },
-  'ai-question-notebook': {
-    title:'把一次提问记成术语卡',color:'#73589d',stages:['提问','释义','归档'],
-    frames:[
-      ['搜索术语','<strong>什么是 token？</strong>','从真实阅读中遇到的陌生词开始。'],
-      ['阅读解释','<strong>Token</strong><small>模型处理文本时使用的基本单位</small>','一个 token 可以对应一个词、词的一部分或标点。'],
-      ['形成笔记','<strong>Token ≠ 单词</strong><small>AI 术语笔记 / 文本处理</small>','留下容易混淆的区别，方便下次检索。']
-    ]
-  },
   'prompt-tool': {
     title:'把参考图写成双语提示词',color:'#285bc1',stages:['选图','描述','复制'],
     frames:[

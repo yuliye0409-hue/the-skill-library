@@ -6,7 +6,7 @@ import {skills} from '../data.js';
 const require=createRequire(import.meta.url);
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const baseURL=(process.env.BASE_URL||'http://127.0.0.1:4317').replace(/\/$/,'');
-const output=new URL('../artifacts/yuli-studio/',import.meta.url);
+const output=new URL('../artifacts/the-skill-library/',import.meta.url);
 await fs.mkdir(output,{recursive:true});
 const screenshotPath=name=>fileURLToPath(new URL(name,output));
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_CHANNEL?{channel:process.env.BROWSER_CHANNEL}:{})});
@@ -26,7 +26,7 @@ try{
   check('Shared Book mark in header and footer',await page.locator('.brand svg use').evaluateAll(elements=>elements.length===2&&elements.every(element=>element.getAttribute('href')==='./public/logo.svg#library-mark')));
   check('Self-referential and unbound project cards are removed',await page.locator('[data-project-card="skill-garden"], [data-project-card="creative-workbench"], [data-project-card="automation-kit"]').count()===0&&await page.locator('#project-count').textContent()==='02');
   check('No old public-facing brand',await page.locator('body').textContent().then(text=>!text.includes('技能自留地')&&!text.includes('THE CREATIVE GARDEN')&&!text.includes('SKILL GARDEN')));
-  check('Favicon switched to library mark',await page.locator('link[rel=icon]').getAttribute('href')==='./public/favicon.svg?v=library-1');
+  check('Favicon switched to library mark',await page.locator('link[rel=icon]').getAttribute('href')==='./public/favicon.svg?v=skill-library-book-2');
   check('Five primary content tabs',await page.locator('.main-tab').count()===5);
   check('Products include both requested tools',await page.locator('#panel-products').isVisible()&&await page.locator('.project-card').count()===2&&await page.locator('[data-project-card="ai-question-notebook"] .project-name').textContent()==='问而知 · AI 使用笔记'&&await page.locator('[data-project-card="prompt-tool"] .project-name').textContent()==='Prompt-Tool · 图像提示词');
   check('Notebook project links to its real repository and live demo',await page.locator('#project-grid [data-repository="ai-question-notebook"]').getAttribute('href')===siteConfig.projects['ai-question-notebook'].repository&&await page.locator('#project-grid [data-demo-link="ai-question-notebook"]').getAttribute('href')===siteConfig.projects['ai-question-notebook'].demo);

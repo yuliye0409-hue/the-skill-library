@@ -27,4 +27,4 @@ server.on('error', error => {
   console.error(error.code === 'EADDRINUSE' ? `Port ${port} is already in use. Set PORT to use a different port.` : error.message);
   process.exitCode = 1;
 });
-server.listen(port, '127.0.0.1', () => console.log(`Skill Garden is ready at http://127.0.0.1:${port}`));
+server.listen(port, '127.0.0.1', () => console.log(`The Skill Library is ready at http://127.0.0.1:${port}`));
