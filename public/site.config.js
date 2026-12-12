@@ -20,6 +20,7 @@ export const siteConfig = {
     'prompt-tool': { repository: 'https://github.com/yuliye0409-hue/Prompt-Tool', demo: null, download: 'https://github.com/yuliye0409-hue/Prompt-Tool/archive/refs/heads/main.zip' },
   },
   skills: {
+    'nano-banana-product-swap': 'https://github.com/yuliye0409-hue/the-skill-library',
     'office-keyboard-mouse-tvc': 'https://github.com/yuliye0409-hue/the-skill-library',
     'copywriting-master': 'https://github.com/yuliye0409-hue/the-skill-library',
     'amazon-keyboard-video-v8': 'https://github.com/yuliye0409-hue/the-skill-library',

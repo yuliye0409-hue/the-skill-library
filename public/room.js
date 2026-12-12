@@ -2,7 +2,7 @@ import {skills,projects} from '../data.js';
 import {showBookDemo} from './book-demo.js';
 import {siteConfig} from './site.config.js';
 const $ = selector => document.querySelector(selector);
-const colors=['#ecebe6','#f26b1d','#efe6d4','#1f4a3a','#1d4fd6'];
+const colors=['#ecebe6','#f26b1d','#efe6d4','#1f4a3a','#edcf68','#1d4fd6'];
 const libraryTools=projects.filter(project=>project.id!=='ai-question-notebook');
 const books=[...skills,...libraryTools].map((item,i)=>({
   item,id:item.id,title:item.name||item.title,group:item.source?'Skills':item.type,

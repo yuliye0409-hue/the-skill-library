@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 478" role="img">
+  <title>产品换景提示词 · Nano Banana Product Swap</title>
+  <rect width="360" height="478" fill="#edcf68"/>
+  <g font-family="Arial, Microsoft YaHei, sans-serif" fill="#29291f">
+    <text x="27" y="35" font-size="12" font-weight="700" letter-spacing="1.6">NANO BANANA / PRODUCT SWAP</text>
+    <path d="M27 49h306m-306 378h306" stroke="#29291f" opacity=".55"/>
+    <g font-size="57" font-weight="900" letter-spacing="-2"><text x="25" y="115">产品换景</text><text x="25" y="177">提示词</text></g>
+    <g transform="rotate(-8 125 305)"><rect x="31" y="228" width="166" height="137" fill="#313c35"/><circle cx="77" cy="265" r="17" fill="#edcf68"/><path d="m39 350 59-57 28 23 41-48 20 82z" fill="#81a08c"/></g>
+    <g transform="rotate(6 238 330)"><rect x="150" y="272" width="168" height="121" fill="#f9f3df"/><path d="M164 368h140" stroke="#c7b691" stroke-width="5"/><path d="M186 302h66v41q0 18-18 18h-29q-19 0-19-18z" fill="#718f88"/><path d="M250 310h11a14 14 0 0 1 0 28h-11" stroke="#718f88" stroke-width="8" fill="none"/></g>
+    <text x="27" y="452" font-size="14">场景融合 · 双语提示词</text><text x="333" y="452" text-anchor="end" font-size="11" font-weight="700">The Skill Library</text>
+  </g>
+</svg>

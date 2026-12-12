@@ -3,6 +3,14 @@ const keyboard = '<div class="demo-keyboard" aria-label="键盘与鼠标"><i></i
 const landscape = '<div class="demo-landscape" aria-label="夕阳与山脊"></div>';
 const mark = '<div class="demo-mark">◐</div>';
 const demos = {
+  'nano-banana-product-swap': {
+    title:'把产品放进参考光线', color:'#846319', stages:['产品','参考','提示词'],
+    frames:[
+      ['产品图 · 外观提取','<strong>磨砂白杯</strong><small>圆柱杯身 / 弧形杯柄</small>','记录可见的轮廓和表面材质。'],
+      ['参考图 · 环境拆解','<strong>浅木桌 × 窗光</strong><small>左侧柔光 / 右侧留白</small>','提取布景与机位，用白杯替换参考图里的主体。'],
+      ['双语输出 · 节选','<strong>磨砂白杯置于浅木桌上</strong><small>A matte white mug on pale wood, softly lit from the left.</small>','把两个来源合并成同一画面描述，分别复制中英文版本。']
+    ]
+  },
   'office-keyboard-mouse-tvc': {
     title:'把 15 秒分给三个镜头', color:'#bf5833', stages:['开场','操作','收尾'],
     frames:[
