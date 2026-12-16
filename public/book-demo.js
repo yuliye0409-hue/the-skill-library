@@ -11,6 +11,14 @@ const demos = {
       ['双语输出 · 节选','<strong>磨砂白杯置于浅木桌上</strong><small>A matte white mug on pale wood, softly lit from the left.</small>','把两个来源合并成同一画面描述，分别复制中英文版本。']
     ]
   },
+  'ecommerce-sku-template-swap': {
+    title:'同夹素材到批量套版', color:'#235c66', stages:['预检','首图','批量'],
+    frames:[
+      ['同夹扫描 · 比例锁定','<strong>原渲染图 3:4 × 替换 SKU</strong><small>白底预处理 / 提取背光与遮挡</small>','自动读取画幅比例与产品视觉特征，不改动背景与前景人手。'],
+      ['首图试点 · 局部自检','<strong>Nano 3 首图确认</strong><small>比例偏差 ≤ 2% / 100% 放大验真</small>','先出第一张并核查字符、背光与防变形，确认无误再放行。'],
+      ['批量出图 · 同比例交付','<strong>多色 SKU 批量替换</strong><small>场景一致 / 外观一致 / 零畸变</small>','沿用已验证配方批量生成其余款式并输出尺寸验收表。']
+    ]
+  },
   'office-keyboard-mouse-tvc': {
     title:'把 15 秒分给三个镜头', color:'#bf5833', stages:['开场','操作','收尾'],
     frames:[

@@ -21,6 +21,7 @@ export const siteConfig = {
   },
   skills: {
     'nano-banana-product-swap': 'https://github.com/yuliye0409-hue/the-skill-library',
+    'ecommerce-sku-template-swap': 'https://github.com/yuliye0409-hue/the-skill-library',
     'office-keyboard-mouse-tvc': 'https://github.com/yuliye0409-hue/the-skill-library',
     'copywriting-master': 'https://github.com/yuliye0409-hue/the-skill-library',
     'amazon-keyboard-video-v8': 'https://github.com/yuliye0409-hue/the-skill-library',
