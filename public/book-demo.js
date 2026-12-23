@@ -28,11 +28,11 @@ const demos = {
     ]
   },
   'copywriting-master': {
-    title:'为同一卖点换一句表达', color:'#b24d28', stages:['原文','语境','改写'],
+    title:'本土化文案到原尺寸自动改图', color:'#b24d28', stages:['策划','排版','批量'],
     frames:[
-      ['原图上的卖点','<strong>紧凑键盘<br>节省桌面空间</strong>','提取产品信息，保留“紧凑”这个事实。'],
-      ['目标市场 · US','<strong>Compact layout.</strong><small>居家办公 / 小桌面</small>','把规格翻译成使用者关心的桌面空间。'],
-      ['英文海报标题','<strong>Small keyboard.<br>More desk.</strong>','用两行短句排成主标题，给产品图留出位置。']
+      ['扫描与三版策划','<strong>批量详情图 × 本土语境</strong><small>痛点 / 行动 / 情感三版文案</small>','自动读取像素尺寸并对超长图补边防变形，精准锁定参数与去标要求。'],
+      ['五级排版 · 首图验真','<strong>Montserrat + Inter 紧行距</strong><small>首图 Nano 3 生成 / 双图质检</small>','按五级主副层级与 1.05x 紧行距生成首图，确认字宽与留白后再放行。'],
+      ['批量改字 · 1:1 还原','<strong>全系列统一字体与尺寸</strong><small>1440×H 像素精确一致</small>','锁定已确认规范批量出图并裁回补边，零畸变交付整套详情页。']
     ]
   },
   'amazon-keyboard-video-v8': {

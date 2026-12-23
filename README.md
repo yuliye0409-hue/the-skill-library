@@ -6,7 +6,7 @@
 
 现已收录「办公键鼠完整 TVC 策划」Skill：先交付 TVC 方案与九宫格制作规范，完成版回传后再读图、编写视频脚本与英文提示词。已替换原「视频分镜脚本编写」条目，支持查看用法、复制调用提示词及下载完整技能 ZIP。
 
-另已收录「文案策划大师」Skill：将图片中的产品卖点改写为目标市场的本土化文案，并提供排版建议与保留原图视觉的改图提示词。下载包原样保留用户提供的 ZIP，仅含 `SKILL.md`；解压后需放入独立技能目录。详情入口：`?skill=copywriting-master#skills`。
+另已升级收录「文案策划大师」Skill（`localized-copy-image-prompt`）：支持单图及多级子目录批量扫描、目标市场三版高转化文案重构、五级主副标题平面排版与紧凑行距控制，并直接调用 Google Flow Nano Banana 3（`nano3`）首图确认后批量改字且 100% 精确还原原图像素尺寸。完整下载包包含 `SKILL.md` 与 `scripts/prepare_copy_inputs.ps1`、`scripts/finalize_copy_output.ps1`。详情入口：`?skill=copywriting-master#skills`。
 
 ## 在线访问与跨设备编辑
 
